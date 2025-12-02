@@ -1,0 +1,5 @@
+1.Git tracks changes in your code so you can review history, revert mistakes, and collaborate safely.
+
+2.You can create branches to develop features independently.
+
+3.Git enables teams to work in parallel, resolve conflicts, and synchronize updates smoothly across projects.
