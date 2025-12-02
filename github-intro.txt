@@ -1,0 +1,9 @@
+GitHub is an online platform that stores code, making it easy to access your projects from anywhere.
+
+It helps teams work together, letting people share changes, review each other’s code, and track tasks.
+
+GitHub uses Git, so you can save versions of your work and go back if something breaks.
+
+You can create branches to work on new features without affecting the main project.
+
+It’s also a great place to showcase your projects, especially when applying for internships or jobs.
